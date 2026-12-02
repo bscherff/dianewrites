@@ -267,7 +267,7 @@
         >
           <input type="hidden" name="_subject" value="New message from dianewrites.org">
           <!-- Honeypot: invisible to real users; bots fill it and Formspree discards the submission -->
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" aria-hidden="true" autocomplete="off">
           <div class="form-group">
             <label for="contact-name">Name</label>
             <input type="text" id="contact-name" name="name" required placeholder="Your name" autocomplete="name">

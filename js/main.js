@@ -157,7 +157,7 @@
           errNote.style.cssText = 'color:#A86D56;font-size:0.9rem;margin-top:0.75rem;text-align:center;';
           contactForm.appendChild(errNote);
         }
-        errNote.textContent = 'Something went wrong. Please email directly at hello@dianewrites.org.';
+        errNote.textContent = 'Something went wrong. Please try again in a little while.';
       }
     });
   }

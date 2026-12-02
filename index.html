@@ -36,7 +36,7 @@
     default-src 'self';
     style-src 'self' https://fonts.googleapis.com;
     font-src https://fonts.gstatic.com;
-    img-src 'self' https: data:;
+    img-src 'self' data:;
     script-src 'self';
     connect-src 'self' https://formspree.io;
     form-action 'self' https://formspree.io;
@@ -163,12 +163,13 @@
             <span class="book-detail-item"><strong>Setting:</strong> Savannah, Georgia — 1950s</span>
             <span class="book-detail-item"><strong>School:</strong> St. Vincent's Academy</span>
           </div>
+          <p class="book-detail-item"><strong>Status:</strong> In progress — coming soon. Use the contact form below to say hello.</p>
           <!-- Purchase link: add when book is available -->
           <!-- <a href="#" class="btn btn-primary">Order the Book</a> -->
         </div>
         <div class="book-cover">
           <img
-            src="https://placehold.co/300x450/C4856A/FAF7F2?text=Girls+to+Pearls"
+            src="media/book-cover-placeholder.svg"
             alt="Girls to Pearls — book cover, coming soon"
             width="300"
             height="450"
@@ -249,24 +250,16 @@
           Whether you're a reader, a bookseller, a journalist, or someone who grew up in Savannah — Diane would love to hear from you.
         </p>
 
-        <!--
-          FORMSPREE SETUP INSTRUCTIONS:
-          1. Go to https://formspree.io and create a free account (50 submissions/month free)
-          2. Create a new form — you'll receive a unique endpoint like: https://formspree.io/f/xyzabcde
-          3. Replace "YOUR_FORMSPREE_ID" below with your actual form ID (e.g. "xyzabcde")
-          4. The form action should read: action="https://formspree.io/f/xyzabcde"
-          5. Formspree handles spam filtering and email delivery
-        -->
         <form
           class="contact-form"
-          action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+          action="https://formspree.io/f/xgodveby"
           method="POST"
           id="contact-form"
           novalidate
         >
           <input type="hidden" name="_subject" value="New message from dianewrites.org">
           <!-- Honeypot: invisible to real users; bots fill it and Formspree discards the submission -->
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="text" name="_gotcha" class="hp-field" tabindex="-1" aria-hidden="true" autocomplete="off">
           <div class="form-group">
             <label for="contact-name">Name</label>
             <input type="text" id="contact-name" name="name" required placeholder="Your name" autocomplete="name">
@@ -286,9 +279,7 @@
           Your message is handled securely via <a href="https://formspree.io/legal/privacy-policy" rel="noopener noreferrer" target="_blank">Formspree</a> and will only be used to respond to your inquiry.
         </p>
 
-        <p class="contact-email-direct">
-          Or write directly: <a href="mailto:hello@dianewrites.org">hello@dianewrites.org</a>
-        </p>
+        <!-- Direct email line: restore once the dianewrites.org mailbox exists -->
       </div>
     </section>
 

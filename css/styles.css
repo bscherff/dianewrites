@@ -839,3 +839,9 @@ em {
     height: clamp(540px, 75vh, 900px);
   }
 }
+
+/* Honeypot field: hidden from users (inline styles are blocked by the CSP) */
+.hp-field { display: none; }
+
+/* 404 page */
+.not-found { text-align: center; min-height: 70vh; }

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dianewrites.org/sitemap.xml
+Sitemap: https://dianehaganscherff.com/sitemap.xml

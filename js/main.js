@@ -12,6 +12,7 @@
   // ── Footer year ─────────────────────────────────────────────
   const yearEl = document.getElementById('footer-year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+  document.querySelectorAll('.copy-year').forEach(el => { el.textContent = new Date().getFullYear(); });
 
   // ── Hamburger menu toggle ────────────────────────────────────
   const navToggle = document.querySelector('.nav-toggle');
